@@ -1,8 +1,10 @@
 # 🔀 DataOps Studio
 > Scaffold Apache Airflow / Prefect pipeline DAGs, Great Expectations data quality test schemas, and database sync verification.
 
-[![Studio](https://img.shields.io/badge/Developer_Studio-Live-brightgreen)](https://pradeeptalari14.github.io/portfolio/tools/dataops/)
+[![Studio](https://img.shields.io/badge/Developer_Studio-Live-brightgreen)](https://pradeeptalari.me/tools/dataops/)
 [![Category](https://img.shields.io/badge/Category-observability-blue)]()
+[![Ecosystem](https://img.shields.io/badge/Portfolio%20Ecosystem-341%20Studios-6366f1.svg)](https://pradeeptalari.me/projects/)
+[![Architecture DAG](https://img.shields.io/badge/Architecture-DAG%20%26%20Course-10b981.svg)](https://pradeeptalari.me/tools/repo-learning/)
 
 ---
 
@@ -20,7 +22,7 @@ Each option combination produces different output — try different settings to 
 ## 🔄 Workflow
 
 ```
-1. Open Studio → https://pradeeptalari14.github.io/portfolio/tools/dataops/
+1. Open Studio → https://pradeeptalari.me/tools/dataops/
 2. Configure all parameters (options change the generated output)
 3. Review the live output in the editor tabs
 4. Download or Copy the generated files
@@ -47,7 +49,10 @@ cd tp-dataops
 
 | Resource | Link |
 |----------|------|
-| Interactive Studio | [Open →](https://pradeeptalari14.github.io/portfolio/tools/dataops/) |
-| All 91 Studios | [Dashboard →](https://pradeeptalari14.github.io/portfolio/tools/) |
+| Interactive Studio | [Open →](https://pradeeptalari.me/tools/dataops/) |
+| All 91 Studios | [Dashboard →](https://pradeeptalari.me/tools/) |
 
-*Part of [Talari Pradeep Developer Studio Portfolio](https://pradeeptalari14.github.io/portfolio)*
+*Part of [Talari Pradeep Developer Studio Portfolio](https://pradeeptalari.me)*
+
+---
+*Synchronized with [DataOps Studio Studio](https://pradeeptalari.me/tools/dataops/) & [Repository Learning DAG](https://pradeeptalari.me/tools/repo-learning/) — [Talari Pradeep Portfolio](https://pradeeptalari.me)*
